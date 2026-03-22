@@ -1,0 +1,100 @@
+
+
+// Classe Usuario
+
+// 🏗️ Construtor
+// Serve para que um objeto nunca nasça inválido
+// Se algo estiver errado → lança exceção imediatamente.
+
+// 1️⃣ Fail Fast
+
+   Se algo estiver errado → lança exceção imediatamente. 
+
+// 2️⃣ Objeto Sempre Válido
+
+// Não existe Usuario inválido no sistema.
+
+// 3️⃣ Padronização de Dados
+
+// Normaliza nome e email no momento da criação.
+
+// 4️⃣ Estado Inicial Definido
+
+// Define:
+
+// ID
+
+// Status
+
+// Data de criação 
+
+// ValidarNome(nome); 
+// Antes de criar o objeto, verificamos:
+// Não é vazio
+// Não é nulo
+// Tem tamanho mínimo
+// Segue a mesma regra para validar o email
+
+
+// .Trim(): Serve para retirar espaços antes e depois
+// ToLower(): Serve para padronizar o email
+// UtcNow: UTC evita problemas de fuso horário, É padrão em sistemas profissionais e Facilita auditoria futura
+// Guid.NewGuid(): Gera identificador único, Não depende de banco e Mantém identidade da entidade
+// ?. Permite que a propriedade seja opcional. Nula ou não.
+// c + w + TAB 2X => Aparece o Console.Writeline sem precisar digitar 
+// Ctrl + k+c => Comenta todo o código  
+
+ 
+
+
+Classe TarefaDomestica
+
+public TarefaDomestica() => Construtor
+
+A lógica do construtor nesse caso é garantir que que a tarefa já nasça em um estado válido e consistente.
+
+
+ Todos os sets estão encapsulado para que apenas o método possa altera lo. 
+ Os Atributos encapsulados são aqueles com mudança de estado.
+
+ 1️⃣ ValidarTitulo(titulo);
+
+Uma tarefa não pode existir sem título.
+
+Se não validar aqui, você poderia ter: new TarefaDomestica("", "", "", "", null);
+Isso quebraria a regra do domínio.
+
+🔴 Se for inválido → lança exceção → objeto não é criado.
+
+Status = "Pendente";
+
+Essa é uma regra de negócio importante:
+
+Toda tarefa nasce como Pendente.
+
+Ela não nasce "Concluída".
+Ela não nasce "Em andamento".
+
+Isso mantém o fluxo de estado controlado.
+
+
+DataVencimento = dataVencimento;
+
+Aqui permitimos que:
+
+A tarefa tenha prazo
+ou
+
+Não tenha prazo
+
+Por isso usamos DateTime?.
+
+
+Excluida = false;
+
+Regra:
+
+Toda tarefa nasce ativa (não excluída).
+
+Se você usar exclusão lógica (soft delete), isso é essencial.
+

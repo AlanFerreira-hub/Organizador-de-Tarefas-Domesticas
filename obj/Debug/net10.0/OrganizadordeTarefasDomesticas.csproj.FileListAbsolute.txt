@@ -1,0 +1,14 @@
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\bin\Debug\net10.0\OrganizadordeTarefasDomesticas.exe
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\bin\Debug\net10.0\OrganizadordeTarefasDomesticas.deps.json
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\bin\Debug\net10.0\OrganizadordeTarefasDomesticas.runtimeconfig.json
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\bin\Debug\net10.0\OrganizadordeTarefasDomesticas.dll
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\bin\Debug\net10.0\OrganizadordeTarefasDomesticas.pdb
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\obj\Debug\net10.0\OrganizadordeTarefasDomesticas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\obj\Debug\net10.0\OrganizadordeTarefasDomesticas.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\obj\Debug\net10.0\OrganizadordeTarefasDomesticas.AssemblyInfo.cs
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\obj\Debug\net10.0\OrganizadordeTarefasDomesticas.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\obj\Debug\net10.0\OrganizadordeTarefasDomesticas.dll
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\obj\Debug\net10.0\refint\OrganizadordeTarefasDomesticas.dll
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\obj\Debug\net10.0\OrganizadordeTarefasDomesticas.pdb
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\obj\Debug\net10.0\OrganizadordeTarefasDomesticas.genruntimeconfig.cache
+C:\Users\User\Downloads\OrganizadordeTarefasDomesticas\obj\Debug\net10.0\ref\OrganizadordeTarefasDomesticas.dll

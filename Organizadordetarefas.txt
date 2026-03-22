@@ -1,0 +1,51 @@
+🏡 Projeto: Organizador de Tarefas Domésticas
+🎯 Tema: Controle de tarefas da casa
+
+Um sistema para organizar atividades do dia a dia como:
+
+-Limpeza
+
+-Compras
+
+-Contas a pagar
+
+-Manutenção
+
+-Organização
+
+Simples, útil e fácil de explicar em entrevista.
+
+🧩 Conceito do Sistema
+Em vez de “tarefas genéricas”, o sistema organiza:
+🧹 Tarefas domésticas👥 Responsável pela tarefa
+📅 Data de vencimento
+🔔 Status
+⭐ Prioridade
+📌 Funcionalidades
+
+
+
+1️⃣ Criar tarefa
+
+Campos:
+Título
+Descrição
+Categoria (Limpeza, Compras, Contas, Manutenção, Outros)
+Responsável
+Data de vencimento
+Prioridade (Baixa, Média, Alta)
+
+
+2️⃣ Status da tarefa
+
+Pendente
+Em andamento
+Concluída
+
+
+3️⃣ Filtros
+
+Por responsável
+Por categoria
+Por status
+Por tarefas vencidas
